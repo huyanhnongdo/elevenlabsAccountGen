@@ -1,0 +1,39 @@
+# Secrets
+config.toml
+.env
+
+# Old scripts with hardcoded keys
+captcha.py
+a.py
+c.py
+v.py
+
+# Large data files
+burpsuite.txt
+burpsuite_sample.txt
+burpsuite_docs/
+
+# Account data
+accounts.txt
+accounts.json
+
+# Runtime
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# Temp / scratch
+temp/
+scripts/
+
+# Python
+venv/
+.venv/
+*.egg-info/
+dist/
+.claude/settings.json
+.claude/
+CLAUDE.md
+burpsuite_docs/
+burpsuite_sample.txt

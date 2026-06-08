@@ -1,0 +1,22 @@
+# ElevenLabs Account Generator — Configuration
+# Copy this file to config.toml and fill in your values.
+
+[captcha]
+provider = "ezcaptcha"
+api_key = "your_captcha_api_key_here"
+
+[dongvanfb]
+api_key = "your_dongvanfb_api_key_here"
+account_type = "outlook_new"
+
+[graph]
+email = "you@hotmail.com"
+client_id = "your-azure-ad-client-id"
+refresh_token = "M.C518..."
+
+[generator]
+default_password = "gl#+1[rGeUYL;4FD"
+max_workers = 3
+email_verify_mode = "manual"
+log_level = "INFO"
+proxies = []
